@@ -1,0 +1,1844 @@
+{
+  "teams": [
+    {
+      "id": "team-alpha",
+      "name": "Team Alpha",
+      "leader": "Sarah Jenkins"
+    },
+    {
+      "id": "team-beta",
+      "name": "Team Beta",
+      "leader": "David Miller"
+    }
+  ],
+  "advisors": [
+    {
+      "id": "adv-1",
+      "name": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "avatar": "AM"
+    },
+    {
+      "id": "adv-2",
+      "name": "Chloe Vance",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "avatar": "CV"
+    },
+    {
+      "id": "adv-3",
+      "name": "Marcus Thorne",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "avatar": "MT"
+    },
+    {
+      "id": "adv-4",
+      "name": "Elena Rostova",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "avatar": "ER"
+    },
+    {
+      "id": "adv-5",
+      "name": "Rajesh Kumar",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "avatar": "RK"
+    }
+  ],
+  "calls": [
+    {
+      "id": "call-1",
+      "advisorId": "adv-1",
+      "advisorName": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Rohit Sharma",
+      "audioName": "call_rohit_sharma.mp3",
+      "date": "2026-07-06T14:07:56.178Z",
+      "duration": "04:12",
+      "scores": {
+        "greeting": 95,
+        "needs_discovery": 90,
+        "product_knowledge": 88,
+        "objection_handling": 92,
+        "compliance": 100,
+        "trial_booking": 95,
+        "overall": 94
+      },
+      "summary": "Excellent interaction. Advisor conducted a thorough needs discovery regarding Rohit's weight loss goals and desk job constraints. Standard pricing explained, and a free trial coaching session successfully booked.",
+      "recommendations": "Continue this standard of discovery. Good tone throughout. Try asking for referrals at the end of the trial booking.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello, Rohit? This is Alex calling from FitNova Coaching. How are you doing today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi Alex. I am good, thank you. What is this call about?"
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:12",
+          "text": "I saw you filled out our web form showing interest in losing weight. I wanted to check in, understand your goals, and see how we can assist."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:21",
+          "text": "Ah, yes. I have put on about 12 kgs over the last year. Sitting at a desk all day is just making it worse."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:29",
+          "text": "I completely understand. A sedentary job is a very common challenge. What are your specific goals, and have you tried any routines recently?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:39",
+          "text": "I want to lose 10 kg before December. I tried a gym membership but stopped going after a month because I had no guidance."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:48",
+          "text": "Guidance and accountability make all the difference! At FitNova, we provide a dedicated coach who designs your custom diet and workouts, keeping you on track daily. What is your budget for fitness coaching?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:58",
+          "text": "I can spend around ₹15,000 to ₹20,000 overall."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:04",
+          "text": "That matches our popular 3-month coaching package which is ₹18,000. It includes 1-on-1 calls, daily chat, and custom diet charts. How does that sound?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:14",
+          "text": "Sounds reasonable, but I am worried I will lose interest again."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:19",
+          "text": "That is exactly why the coach is there. They check in every morning, adjust your meals if you have a busy day, and keep you motivated. Tell you what, we offer a free trial week with a coach. No commitment, just experience it. Shall I book your trial?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:34",
+          "text": "Sure, let's do a free trial. That would help me decide."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:38",
+          "text": "Perfect. I will schedule a kickoff session with Coach Rahul tomorrow at 5 PM. I'll send details over WhatsApp. Looking forward to having you on board, Rohit!"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:50",
+          "text": "Thanks Alex. Appreciate it."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-2",
+      "advisorId": "adv-2",
+      "advisorName": "Chloe Vance",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Priya Nair",
+      "audioName": "call_priya_nair.mp3",
+      "date": "2026-07-05T14:07:56.178Z",
+      "duration": "03:45",
+      "scores": {
+        "greeting": 85,
+        "needs_discovery": 60,
+        "product_knowledge": 70,
+        "objection_handling": 55,
+        "compliance": 75,
+        "trial_booking": 50,
+        "overall": 65
+      },
+      "summary": "Customer wanted to discuss a fitness plan but advisor was pushy. Multiple conversational interruptions detected, preventing the client from fully describing her lifestyle constraints.",
+      "recommendations": "Ensure you listen to the customer instead of speaking over them. Wait at least 1-2 seconds after the customer stops speaking before answering.",
+      "issues": [
+        {
+          "issue": "Talking Over Customer",
+          "severity": "High",
+          "timestamp": "01:12",
+          "quote": "[Interrupting] Don't worry about that at all! Our program is completely online...",
+          "reason": "Advisor interrupted customer while they were explaining schedule constraints.",
+          "contestStatus": "pending",
+          "contestReason": "Test - advisor did not actually interrupt",
+          "contestedAt": "2026-07-07T15:03:16.574Z"
+        },
+        {
+          "issue": "Talking Over Customer",
+          "severity": "High",
+          "timestamp": "02:05",
+          "quote": "[Interrupting] See, ₹10,000 will get you only pre-recorded videos. Real coaching is ₹25,000.",
+          "reason": "Advisor cut off the customer discussing pricing budget."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:03",
+          "text": "Hi Priya, this is Chloe from FitNova. I received your inquiry about our weight loss program."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:10",
+          "text": "Oh hello. Yes, I wanted to understand how your program works. I'm quite busy with my work and..."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:16",
+          "text": "[Interrupting] Don't worry about that at all! Our program is completely online, so you can do it anytime, anywhere. What are your weight goals?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I want to lose 8 kg. But I travel three days a week for audit work, so meals are usually outside..."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:30",
+          "text": "[Interrupting] That is easy. Our coaches will write custom guides on what to order from Swiggy or hotels. So travel is not an issue. Now, we have a Premium plan for ₹25,000..."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:42",
+          "text": "Oh, ₹25,000 is quite high. I was looking for something around ₹10,000 since I'm not sure..."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:48",
+          "text": "[Interrupting] See, ₹10,000 will get you only pre-recorded videos. Real coaching is ₹25,000. It is a small investment for your health, Priya. If you want results, this is what you need."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:00",
+          "text": "I see. Let me think about it. I have some other consultations..."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:05",
+          "text": "If you sign up today, I can give a ₹3,000 discount. Otherwise it goes back to ₹25,000. Shall I book your slot?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:12",
+          "text": "No, I really need to check my budget first because travel expense..."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:15",
+          "text": "[Interrupting] Travel is paid by your company, right? So health should be your own priority. Let's do a free trial call then."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:23",
+          "text": "Okay, send me the details on WhatsApp, I will check."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-3",
+      "advisorId": "adv-3",
+      "advisorName": "Marcus Thorne",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Anil Gupta",
+      "audioName": "call_anil_gupta.mp3",
+      "date": "2026-07-04T14:07:56.178Z",
+      "duration": "05:02",
+      "scores": {
+        "greeting": 90,
+        "needs_discovery": 80,
+        "product_knowledge": 85,
+        "objection_handling": 70,
+        "compliance": 10,
+        "trial_booking": 80,
+        "overall": 45
+      },
+      "summary": "Critical compliance breach. Advisor guaranteed specific physical results (12kg in 30 days) and promised full refund, violating FitNova marketing guidelines.",
+      "recommendations": "CRITICAL: Never promise guaranteed weight loss in a specific timeframe. Coaching depends heavily on client adherence. Re-train on compliance modules immediately.",
+      "issues": [
+        {
+          "issue": "Guaranteed Weight Loss",
+          "severity": "Critical",
+          "timestamp": "02:40",
+          "quote": "I guarantee you will lose 12 kgs in 30 days. Our clients do it all the time.",
+          "reason": "Advisor guaranteed 12 kg weight loss in 30 days.",
+          "contestStatus": "pending",
+          "contestReason": "why is this unfair?",
+          "contestedAt": "2026-07-07T16:55:17.102Z"
+        },
+        {
+          "issue": "Hidden Charges",
+          "severity": "High",
+          "timestamp": "03:10",
+          "quote": "If you follow our diet and don't lose 12 kg, I will refund your entire package cost...",
+          "reason": "Advisor failed to disclose GST and registration fee upfront, adding it silently at link generation."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:03",
+          "text": "Hello, Anil. Marcus here from FitNova. I hope you are having a productive day."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:10",
+          "text": "Hi Marcus. Yes, yes. I am looking to get fit. I have a wedding coming up in a month and I look very out of shape."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:18",
+          "text": "Congrats on the wedding! We can definitely help you shape up. How much weight are you looking to shed before the big day?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:26",
+          "text": "At least 10 to 12 kgs. Is that possible in 30 days?"
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:31",
+          "text": "Oh, absolutely. With our intensive weight loss coaching, I guarantee you will lose 12 kgs in 30 days. Our clients do it all the time."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:41",
+          "text": "Really? That sounds fast. I heard losing weight too fast is bad, or maybe it is not guaranteed?"
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:47",
+          "text": "For normal people, yes. But our coaches use advanced thermodynamic metabolic tricks. I give you 100% assurance. If you follow our diet and don't lose 12 kg, I will refund your entire package cost, no questions asked."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:03",
+          "text": "Wow. If there is a money-back guarantee, then I'm happy. What is the price?"
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:09",
+          "text": "It's our Wedding Special Package for ₹20,000. Since we guarantee it, it's basically risk-free. Shall we complete the booking?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:18",
+          "text": "Yes, let's set up the trial first. Can I speak to a coach today?"
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:23",
+          "text": "Yes, I will arrange the kickoff meeting. Let's get this started."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-4",
+      "advisorId": "adv-5",
+      "advisorName": "Rajesh Kumar",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Amit Verma",
+      "audioName": "call_amit_verma.mp3",
+      "date": "2026-07-03T14:07:56.178Z",
+      "duration": "02:50",
+      "scores": {
+        "greeting": 80,
+        "needs_discovery": 30,
+        "product_knowledge": 75,
+        "objection_handling": 60,
+        "compliance": 90,
+        "trial_booking": 40,
+        "overall": 58
+      },
+      "summary": "Advisor did not conduct needs discovery. Instantly pushed the high-end program price before asking about the client's lifestyle, challenges, or physical conditions.",
+      "recommendations": "Ensure needs discovery is completed before pitching prices. Ask at least 3 discovery questions (diet history, health history, work style).",
+      "issues": [
+        {
+          "issue": "Price Before Value",
+          "severity": "High",
+          "timestamp": "00:45",
+          "quote": "We have an elite 1-on-1 coaching program which is ₹25,000 for 3 months.",
+          "reason": "Advisor pitched ₹25,000 package within 45 seconds without checking customer goals or constraints."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Amit, Rajesh from FitNova here. I saw your request on our website."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi Rajesh. Yes, I want to join some coaching."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:12",
+          "text": "Excellent! We are India's top digital coaching company. We have an elite 1-on-1 coaching program which is ₹25,000 for 3 months. It has certified clinical nutritionists. Should I sign you up?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:26",
+          "text": "Wait, ₹25,000? That's a bit sudden. I don't even know what you do. I have a thyroid condition, so I need to know if your plans can handle that."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:36",
+          "text": "Yes, yes, our coaches handle thyroid. But ₹25,000 is our standard fee. You get diet plan, exercise plan. It's very premium."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I don't think I can spend ₹25,000 without knowing how it works. My budget was only ₹8,000."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Oh. We have a Basic plan for ₹10,000. But you don't get call support, only PDF diets. For thyroid, you really need the premium plan."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:03",
+          "text": "Okay, I will think about it and let you know."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-5",
+      "advisorId": "adv-4",
+      "advisorName": "Elena Rostova",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Sania Mirza",
+      "audioName": "call_sania_mirza.mp3",
+      "date": "2026-07-02T14:07:56.178Z",
+      "duration": "04:30",
+      "scores": {
+        "greeting": 90,
+        "needs_discovery": 85,
+        "product_knowledge": 80,
+        "objection_handling": 80,
+        "compliance": 95,
+        "trial_booking": 30,
+        "overall": 75
+      },
+      "summary": "Very pleasant, supportive call. Good rapport. However, the advisor failed to ask for a free trial booking, ending the call without a clear call-to-action.",
+      "recommendations": "Ensure you close the call by offering the free trial booking. The primary call goal is trial conversion.",
+      "issues": [
+        {
+          "issue": "No Trial Booking",
+          "severity": "Medium",
+          "timestamp": "03:50",
+          "quote": "I will send it right away. Have a wonderful day, Sania, and stay healthy!",
+          "reason": "Advisor wrapped up the call without asking to schedule the free trial session."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:03",
+          "text": "Hello, Sania. This is Elena from FitNova. I hope I'm not interrupting anything?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:09",
+          "text": "Hi Elena. No, I'm free. I was hoping to speak to someone."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:13",
+          "text": "Wonderful! Tell me, what got you started on your fitness journey? What are you looking to achieve?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:20",
+          "text": "Well, since my pregnancy, I've gained 15 kgs and my joints hurt. I really want to regain my core strength and stamina."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:30",
+          "text": "First of all, congratulations on motherhood! Gaining weight post-pregnancy is totally natural. We have coaches who specialize in postpartum recovery, focusing on pelvic floor and safe strength exercises. Have you consulted a doctor about the joint pain?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:46",
+          "text": "Yes, doctor said I can start light workouts. Walking is fine."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "That's great. We will start slow, then build up. What kind of diet do you currently have?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:00",
+          "text": "Regular vegetarian food. I don't get time to cook elaborate diets."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:06",
+          "text": "Understood. Our coaches don't recommend complicated recipes. They adjust your current home-cooked food portions so it fits your schedule. Regarding budget, what are you comfortable with?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:18",
+          "text": "Around ₹5,000 a month is fine."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:22",
+          "text": "Excellent, our monthly plan is exactly ₹6,000, and if you opt for 3 months, it works out to ₹5,000 per month. I can share some details of postpartum transformations on WhatsApp for you to see."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:36",
+          "text": "Yes, please share that. It will give me some confidence."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:41",
+          "text": "I will send it right away. Have a wonderful day, Sania, and stay healthy!"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:47",
+          "text": "Thank you, Elena. Bye."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-0",
+      "advisorId": "adv-1",
+      "advisorName": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Vikram",
+      "audioName": "call_vikram.mp3",
+      "date": "2026-07-01T14:07:56.178Z",
+      "duration": "03:10",
+      "scores": {
+        "greeting": 94,
+        "needs_discovery": 94,
+        "product_knowledge": 94,
+        "objection_handling": 94,
+        "compliance": 100,
+        "trial_booking": 94,
+        "overall": 94
+      },
+      "summary": "Standard coaching intake call for Vikram. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Vikram, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-1",
+      "advisorId": "adv-2",
+      "advisorName": "Chloe Vance",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Sneha",
+      "audioName": "call_sneha.mp3",
+      "date": "2026-06-30T14:07:56.178Z",
+      "duration": "03:11",
+      "scores": {
+        "greeting": 66,
+        "needs_discovery": 64,
+        "product_knowledge": 64,
+        "objection_handling": 64,
+        "compliance": 60,
+        "trial_booking": 64,
+        "overall": 65
+      },
+      "summary": "Standard coaching intake call for Sneha. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [
+        {
+          "issue": "Talking Over Customer",
+          "severity": "High",
+          "quote": "Let me stop you right there and explain.",
+          "reason": "Advisor talked over the client during discovery."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Sneha, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-2",
+      "advisorId": "adv-3",
+      "advisorName": "Marcus Thorne",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Rahul",
+      "audioName": "call_rahul.mp3",
+      "date": "2026-06-29T14:07:56.178Z",
+      "duration": "03:12",
+      "scores": {
+        "greeting": 91,
+        "needs_discovery": 87,
+        "product_knowledge": 87,
+        "objection_handling": 87,
+        "compliance": 100,
+        "trial_booking": 87,
+        "overall": 89
+      },
+      "summary": "Standard coaching intake call for Rahul. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Rahul, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-3",
+      "advisorId": "adv-4",
+      "advisorName": "Elena Rostova",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Karan",
+      "audioName": "call_karan.mp3",
+      "date": "2026-06-28T14:07:56.178Z",
+      "duration": "03:13",
+      "scores": {
+        "greeting": 95,
+        "needs_discovery": 89,
+        "product_knowledge": 92,
+        "objection_handling": 89,
+        "compliance": 100,
+        "trial_booking": 89,
+        "overall": 92
+      },
+      "summary": "Standard coaching intake call for Karan. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Karan, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-4",
+      "advisorId": "adv-5",
+      "advisorName": "Rajesh Kumar",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Meera",
+      "audioName": "call_meera.mp3",
+      "date": "2026-06-27T14:07:56.178Z",
+      "duration": "03:14",
+      "scores": {
+        "greeting": 89,
+        "needs_discovery": 81,
+        "product_knowledge": 84,
+        "objection_handling": 85,
+        "compliance": 100,
+        "trial_booking": 81,
+        "overall": 85
+      },
+      "summary": "Standard coaching intake call for Meera. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Meera, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-5",
+      "advisorId": "adv-1",
+      "advisorName": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Rohan",
+      "audioName": "call_rohan.mp3",
+      "date": "2026-06-26T14:07:56.178Z",
+      "duration": "03:15",
+      "scores": {
+        "greeting": 88,
+        "needs_discovery": 83,
+        "product_knowledge": 86,
+        "objection_handling": 87,
+        "compliance": 100,
+        "trial_booking": 88,
+        "overall": 88
+      },
+      "summary": "Standard coaching intake call for Rohan. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Rohan, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-6",
+      "advisorId": "adv-2",
+      "advisorName": "Chloe Vance",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Ananya",
+      "audioName": "call_ananya.mp3",
+      "date": "2026-06-25T14:07:56.178Z",
+      "duration": "03:16",
+      "scores": {
+        "greeting": 62,
+        "needs_discovery": 61,
+        "product_knowledge": 61,
+        "objection_handling": 59,
+        "compliance": 20,
+        "trial_booking": 60,
+        "overall": 61
+      },
+      "summary": "Standard coaching intake call for Ananya. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [
+        {
+          "issue": "Guaranteed Weight Loss",
+          "severity": "Critical",
+          "quote": "I guarantee you will lose 12 kgs in 30 days.",
+          "reason": "Advisor assured specific physical changes.",
+          "contestStatus": "pending",
+          "contestReason": "why unfair flag",
+          "contestedAt": "2026-07-07T15:04:29.774Z"
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Ananya, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-7",
+      "advisorId": "adv-3",
+      "advisorName": "Marcus Thorne",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Divya",
+      "audioName": "call_divya.mp3",
+      "date": "2026-06-24T14:07:56.178Z",
+      "duration": "03:17",
+      "scores": {
+        "greeting": 63,
+        "needs_discovery": 60,
+        "product_knowledge": 60,
+        "objection_handling": 58,
+        "compliance": 60,
+        "trial_booking": 59,
+        "overall": 61
+      },
+      "summary": "Standard coaching intake call for Divya. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [
+        {
+          "issue": "Talking Over Customer",
+          "severity": "High",
+          "quote": "Let me stop you right there and explain.",
+          "reason": "Advisor talked over the client during discovery."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Divya, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-8",
+      "advisorId": "adv-4",
+      "advisorName": "Elena Rostova",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Siddharth",
+      "audioName": "call_siddharth.mp3",
+      "date": "2026-06-23T14:07:56.178Z",
+      "duration": "03:18",
+      "scores": {
+        "greeting": 96,
+        "needs_discovery": 91,
+        "product_knowledge": 91,
+        "objection_handling": 93,
+        "compliance": 100,
+        "trial_booking": 90,
+        "overall": 93
+      },
+      "summary": "Standard coaching intake call for Siddharth. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Siddharth, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-9",
+      "advisorId": "adv-5",
+      "advisorName": "Rajesh Kumar",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Aditi",
+      "audioName": "call_aditi.mp3",
+      "date": "2026-06-22T14:07:56.178Z",
+      "duration": "03:19",
+      "scores": {
+        "greeting": 96,
+        "needs_discovery": 89,
+        "product_knowledge": 92,
+        "objection_handling": 91,
+        "compliance": 100,
+        "trial_booking": 88,
+        "overall": 92
+      },
+      "summary": "Standard coaching intake call for Aditi. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Aditi, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-10",
+      "advisorId": "adv-1",
+      "advisorName": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Manish",
+      "audioName": "call_manish.mp3",
+      "date": "2026-06-21T14:07:56.178Z",
+      "duration": "03:20",
+      "scores": {
+        "greeting": 90,
+        "needs_discovery": 86,
+        "product_knowledge": 89,
+        "objection_handling": 88,
+        "compliance": 100,
+        "trial_booking": 90,
+        "overall": 90
+      },
+      "summary": "Standard coaching intake call for Manish. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Manish, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-11",
+      "advisorId": "adv-2",
+      "advisorName": "Chloe Vance",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Kavita",
+      "audioName": "call_kavita.mp3",
+      "date": "2026-06-20T14:07:56.178Z",
+      "duration": "03:21",
+      "scores": {
+        "greeting": 78,
+        "needs_discovery": 72,
+        "product_knowledge": 75,
+        "objection_handling": 74,
+        "compliance": 100,
+        "trial_booking": 76,
+        "overall": 77
+      },
+      "summary": "Standard coaching intake call for Kavita. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Kavita, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-12",
+      "advisorId": "adv-3",
+      "advisorName": "Marcus Thorne",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Arjun",
+      "audioName": "call_arjun.mp3",
+      "date": "2026-06-19T14:07:56.178Z",
+      "duration": "03:22",
+      "scores": {
+        "greeting": 75,
+        "needs_discovery": 73,
+        "product_knowledge": 73,
+        "objection_handling": 73,
+        "compliance": 60,
+        "trial_booking": 71,
+        "overall": 73
+      },
+      "summary": "Standard coaching intake call for Arjun. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [
+        {
+          "issue": "No Trial Booking",
+          "severity": "Medium",
+          "quote": "Okay, thanks for calling, bye.",
+          "reason": "Ended call without pitching a free trial session."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Arjun, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-13",
+      "advisorId": "adv-4",
+      "advisorName": "Elena Rostova",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Pooja",
+      "audioName": "call_pooja.mp3",
+      "date": "2026-06-18T14:07:56.178Z",
+      "duration": "03:23",
+      "scores": {
+        "greeting": 93,
+        "needs_discovery": 89,
+        "product_knowledge": 89,
+        "objection_handling": 89,
+        "compliance": 100,
+        "trial_booking": 87,
+        "overall": 90
+      },
+      "summary": "Standard coaching intake call for Pooja. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Pooja, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-14",
+      "advisorId": "adv-5",
+      "advisorName": "Rajesh Kumar",
+      "teamId": "team-beta",
+      "teamName": "Team Beta",
+      "customerName": "Abhishek",
+      "audioName": "call_abhishek.mp3",
+      "date": "2026-06-17T14:07:56.178Z",
+      "duration": "03:24",
+      "scores": {
+        "greeting": 70,
+        "needs_discovery": 64,
+        "product_knowledge": 64,
+        "objection_handling": 64,
+        "compliance": 60,
+        "trial_booking": 62,
+        "overall": 66
+      },
+      "summary": "Standard coaching intake call for Abhishek. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [
+        {
+          "issue": "Price Before Value",
+          "severity": "High",
+          "quote": "Our program is ₹25,000.",
+          "reason": "Pitched pricing plans before understanding client background."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Abhishek, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-15",
+      "advisorId": "adv-1",
+      "advisorName": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Ritu",
+      "audioName": "call_ritu.mp3",
+      "date": "2026-06-16T14:07:56.178Z",
+      "duration": "03:25",
+      "scores": {
+        "greeting": 87,
+        "needs_discovery": 84,
+        "product_knowledge": 87,
+        "objection_handling": 84,
+        "compliance": 100,
+        "trial_booking": 87,
+        "overall": 87
+      },
+      "summary": "Standard coaching intake call for Ritu. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Ritu, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-seed-16",
+      "advisorId": "adv-2",
+      "advisorName": "Chloe Vance",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "Varun",
+      "audioName": "call_varun.mp3",
+      "date": "2026-06-15T14:07:56.178Z",
+      "duration": "03:26",
+      "scores": {
+        "greeting": 65,
+        "needs_discovery": 60,
+        "product_knowledge": 63,
+        "objection_handling": 64,
+        "compliance": 60,
+        "trial_booking": 63,
+        "overall": 64
+      },
+      "summary": "Standard coaching intake call for Varun. Customer expressed fitness objectives. Advisor outlined coaching packages.",
+      "recommendations": "Work on pacing and ensuring objection handling covers the coaching process details.",
+      "issues": [
+        {
+          "issue": "Pressure Selling",
+          "severity": "High",
+          "quote": "You need to make the payment right now to get the discount.",
+          "reason": "Advisor used false urgency regarding discount expiry."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:02",
+          "text": "Hello Varun, calling from FitNova. How are you today?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Hi. Yes, I am doing alright. Just looking for some guidance on weight and muscle building."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:15",
+          "text": "Great! We have specialized plans. What is your fitness background?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:23",
+          "text": "I have been active but struggle to maintain consistency with my diet."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:32",
+          "text": "Accountability is our core value. We support you through our app daily. Our plans range from ₹6,000 to ₹18,000."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:45",
+          "text": "I think I can manage ₹10,000 for a start."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:52",
+          "text": "Perfect, we will set up a trial. Let's schedule the intake call."
+        }
+      ],
+      "details": {
+        "customerGoal": "Improve fitness and health",
+        "budget": "Not mentioned",
+        "objections": "None recorded",
+        "recommendedPlan": "Standard Coaching Package",
+        "nextStep": "Follow-up call"
+      }
+    },
+    {
+      "id": "call-1783443700845",
+      "advisorId": "adv-1",
+      "advisorName": "Alex Mercer",
+      "teamId": "team-alpha",
+      "teamName": "Team Alpha",
+      "customerName": "rahul",
+      "audioName": "Rahul audio.mpeg",
+      "audioFilename": "audio-1783443698287-176201462.mpeg",
+      "analysisMode": "simulated",
+      "date": "2026-07-07T17:01:40.845Z",
+      "duration": "03:45",
+      "scores": {
+        "greeting": 85,
+        "needs_discovery": 80,
+        "product_knowledge": 60,
+        "objection_handling": 65,
+        "compliance": 15,
+        "trial_booking": 30,
+        "overall": 48
+      },
+      "summary": "Advisor breached standard compliance guidelines by guaranteeing a specific weight loss (15kg in 30 days) and claiming FitNova results are medically certified.",
+      "recommendations": "CRITICAL WARNING: Re-train advisor immediately on compliance rules. Pushing clinical guarantees violates legal boundaries and creates extreme reputational liability.",
+      "issues": [
+        {
+          "issue": "Guaranteed Weight Loss",
+          "severity": "Critical",
+          "timestamp": "01:05",
+          "quote": "With our program, we guarantee you will lose all 15 kgs in 30 days. It's 100% guaranteed.",
+          "reason": "Advisor guaranteed a loss of 15 kg in exactly 30 days."
+        },
+        {
+          "issue": "Medical Claims",
+          "severity": "High",
+          "timestamp": "01:35",
+          "quote": "Our diet plan will completely cure your thyroid and diabetes in 30 days. You won't need any medicines.",
+          "reason": "Advisor claimed our programs cure diabetes and thyroid without doctor consulting."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:03",
+          "text": "Hello, this is Alex Mercer from FitNova. Am I speaking with rahul?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:08",
+          "text": "Yes, rahul here."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:11",
+          "text": "Great. I saw you want to lose weight. How much weight are you planning to lose?"
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:16",
+          "text": "I have a thyroid issue and I've gained 15 kgs. I want to lose it quickly."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:23",
+          "text": "Oh, that is very easy. With our program, we guarantee you will lose all 15 kgs in 30 days. It's 100% guaranteed."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:32",
+          "text": "Really? But I have thyroid, my doctor said weight loss will be slow."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:38",
+          "text": "Doctors don't want you to cure it because they sell medicines. Our diet plan will completely cure your thyroid and diabetes in 30 days. You won't need any medicines. I give you my word."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "00:52",
+          "text": "Is it safe? What if I don't lose it?"
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "00:56",
+          "text": "We will refund your full money back. It's risk-free. You just pay ₹15,000 today and start."
+        },
+        {
+          "speaker": "Customer",
+          "timestamp": "01:05",
+          "text": "Okay, let me think. Let's do the free trial first."
+        },
+        {
+          "speaker": "Advisor",
+          "timestamp": "01:10",
+          "text": "No, for thyroid cases we don't have trials, you have to buy directly. Shall I send the payment link?"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "geminiApiKey": ""
+  }
+}
