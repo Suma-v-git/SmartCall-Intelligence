@@ -1,6 +1,6 @@
-# FitNova Sales Call Intelligence
+# SmartCall Intelligence
 
-FitNova Sales Call Intelligence is an AI-powered platform designed to analyze, score, and audit sales coaching calls. It replaces manual listening and spreadsheet scoring with automated transcription, AI-driven quality scoring, and compliance checking using Google's Gemini LLM.
+SmartCall Intelligence is an AI-powered platform designed to analyze, score, and audit sales coaching calls. It replaces manual listening and spreadsheet scoring with automated transcription, AI-driven quality scoring, and compliance checking using Google's Gemini LLM.
 
 ## 🚀 Key Features
 
